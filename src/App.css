@@ -1,0 +1,311 @@
+.page-header {
+  padding: 24px 0;
+}
+
+.container {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.main-nav {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.nav-logo {
+  margin-right: auto;
+  font-weight: 700;
+  font-size: 20px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 24px;
+}
+
+.nav-link {
+  font-size: 18px;
+  color: #21243d;
+}
+
+.nav-link--active {
+  color: #ff6464;
+}
+
+
+
+.hero {
+  padding: 40px 0 50px;
+}
+
+.hero-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.hero-text {
+  max-width: 500px;
+}
+
+.hero-title {
+  font-size: 44px;
+  line-height: 1.2;
+  margin: 0 0 20px;
+}
+
+.hero-description {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.hero-button {
+  border: none;
+  padding: 14px 32px;
+  background-color: #ff6464;
+  color: #fff;
+  font-size: 16px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.hero-avatar-wrapper {
+  flex-shrink: 0;
+}
+
+.hero-avatar {
+  width: 240px;
+  height: 240px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+
+
+.section {
+  padding: 32px 0;
+}
+
+.section--light {
+  padding: 32px 0;
+  background-color: #edf7fa;
+}
+
+.section-title {
+  font-size: 22px;
+  margin: 0 0 24px;
+}
+
+.section-title--page {
+  font-size: 34px;
+  margin-bottom: 32px;
+}
+
+
+
+.posts-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.post-card {
+  background-color: #fff;
+  padding: 24px;
+  border-radius: 4px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.03);
+}
+
+.post-title {
+  margin: 0 0 12px;
+  font-size: 20px;
+}
+
+.post-meta {
+  margin: 0 0 16px;
+  font-size: 14px;
+  color: #888;
+}
+
+.post-divider {
+  margin: 0 8px;
+}
+
+.post-text {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+
+
+.works-list {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  margin-top: 16px;
+}
+
+.works-list--page {
+  margin-top: 8px;
+}
+
+.work-card {
+  display: grid;
+  grid-template-columns: 246px 1fr;
+  gap: 18px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.work-card-image {
+  border-radius: 6px;
+}
+
+.work-card-title {
+  font-size: 24px;
+  font-weight: 700;
+  display: inline-block;
+  margin-bottom: 8px;
+}
+
+.work-card-meta {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 14px;
+}
+
+.work-card-year {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 16px;
+  background-color: #142850;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.work-card-category {
+  font-size: 16px;
+  color: #8695a4;
+}
+
+.work-card-text {
+  font-size: 16px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+
+
+.work-details-title {
+  font-size: 34px;
+  margin: 0 0 12px;
+}
+
+.work-details-meta {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.work-details-text {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+
+.work-details-image {
+  margin: 16px 0 32px;
+  border-radius: 6px;
+}
+
+.work-details-heading1 {
+  font-size: 30px;
+  margin-bottom: 8px;
+}
+
+.work-details-heading2 {
+  font-size: 24px;
+  margin-top: 0;
+  margin-bottom: 12px;
+}
+
+
+
+.page-footer {
+  padding: 40px 0 24px;
+}
+
+.footer-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.footer-socials {
+  display: flex;
+  gap: 24px;
+}
+
+.footer-socials img {
+  width: 30px;
+  height: 30px;
+}
+
+.footer-copy {
+  font-size: 14px;
+  color: #8695a4;
+}
+
+
+
+.link {
+  color: #ff6464;
+}
+
+
+
+@media (max-width: 768px) {
+  .header-inner {
+    justify-content: center;
+  }
+
+  .hero-inner {
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+
+  .hero-text {
+    max-width: 100%;
+  }
+
+  .posts-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .work-card {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-avatar {
+    width: 200px;
+    height: 200px;
+  }
+}
